@@ -149,8 +149,6 @@ Données comparatives des horaires de décès :
 
 ## 📊 Analyse et visualisations
 
-![Dashboard Dr Death](screen_dashboard.png)
-
 *(Cette section sera complétée avec les captures d'écran du Dashboard Power BI)*
 
 ### Questions explorées :
