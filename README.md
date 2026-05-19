@@ -149,22 +149,34 @@ Données comparatives des horaires de décès :
 
 ## 📊 Analyse et visualisations
 
-*(Cette section sera complétée avec les captures d'écran du Dashboard Power BI)*
+Le Dashboard Power BI créé pour ce projet répond à la problématique en s'appuyant sur 5 visualisations complémentaires.
 
-### Questions explorées :
-- Quelle est la répartition par genre des victimes ?
-- Quelle est la distribution des âges au moment du décès ?
-- Comment les meurtres se répartissent-ils dans le temps (par année) ?
-- À quelles heures de la journée les décès survenaient-ils chez Shipman vs les autres médecins ?
-- Y a-t-il une évolution du rythme des meurtres au fil des années ?
+![Dashboard Dr Death](screen_dashboard.png)
 
----
+### 1. Répartition par genre des victimes
+82,79% des victimes étaient des femmes (178 sur 215), contre seulement 17,21% d'hommes (37). Shipman ciblait massivement les femmes âgées, perçues comme plus vulnérables et moins susceptibles d'éveiller des soupçons.
+
+### 2. Évolution des meurtres par année
+Le graphique montre une augmentation progressive à partir de 1993, avec un pic en 1997-1998 juste avant son arrestation. Shipman se sentait de plus en plus à l'abri des soupçons.
+
+### 3. Distribution des âges des victimes
+Les victimes appartenaient presque exclusivement aux tranches 75-84 ans. Ces personnes âgées dont le décès semblait naturel facilitaient l'impunité du médecin.
+
+### 4. Horaires des décès : Shipman vs autres médecins
+La courbe de Shipman présente un pic massif entre 13h et 16h, correspondant à ses visites à domicile. Les autres médecins ont des décès répartis uniformément. Cette anomalie aurait pu alerter les autorités bien plus tôt.
+
+### 5. Lieu des décès des victimes
+94,88% des victimes (204 sur 215) sont décédées à leur domicile. Shipman profitait de ses visites médicales pour agir sans témoins.
+
 
 ## ✅ Conclusion
 
-*(À compléter après analyse des visualisations)*
+L'analyse des données met en évidence un profil de ciblage clair : des femmes âgées de 75 à 84 ans, tuées à domicile en après-midi lors des visites médicales.
 
----
+Ces patterns auraient pu être détectés statistiquement bien avant 1998. La concentration des décès en après-midi, le taux de mortalité anormalement élevé et la surreprésentation des femmes âgées constituent des signaux qui auraient dû alerter le système de santé britannique.
+
+Ce projet illustre la puissance de l'analyse de données : des chiffres bien visualisés peuvent révéler des vérités que l'œil humain ne perçoit pas, et potentiellement sauver des vies.
+
 
 ## 📚 Sources et ressources
 
